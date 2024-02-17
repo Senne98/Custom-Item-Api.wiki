@@ -10,7 +10,10 @@ This is the file structure of a block and item pack:
 ```
 
 
-put this in 
+put this in
 
-- Custom Item API folder
-	- packs folder
+```
+- plugins
+   - Custom_Item_Api
+	- packs
+```
