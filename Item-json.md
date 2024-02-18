@@ -2,10 +2,7 @@
 {
 	"texture": {
 		"material": "minecraft:item",
-		"cmd": {
-			"use_cmd": boolean,
-			"cmd": int
-			}
+		"cmd": int               //optional
 	},
 	"name": "string",       //optional
 	"lore": [               //optional
