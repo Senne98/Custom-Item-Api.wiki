@@ -4,7 +4,7 @@ Put it in the transparent/default block folder depending on what you want
 {
 	"texture": {
 		"material": "minecraft:item",
-		"cmd": int,                  //optional
+		"cmd": int                  //optional
 		},
 	"placement": {
 		"placed_block": "minecraft:block",
