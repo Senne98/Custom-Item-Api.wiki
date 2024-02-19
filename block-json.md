@@ -1,5 +1,3 @@
-Put it in the transparent/default block folder depending on what you want
-
 ```json
 {
 	"texture": {
