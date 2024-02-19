@@ -13,10 +13,10 @@ If you want to place a custom block using this item you can add this with Custom
 
 example:
 ````java
-NamespacedKey itemKey = new NamespacedKey(plugin, "Test");
+NamespacedKey itemKey = new NamespacedKey(plugin, "example_item");
 CustomItem customItem = new CustomItem(Material.FURNACE, itemKey, Class.forName("org.super_man2006.custom_item_api.utils.blocks.EmptyCustomItemAction"));
 customItem.setCustomBlock(blockKey);
-customItem.setName(Component.text("Beautiful Furnace"));
+customItem.setName(Component.text("Example"));
 ``````
 
 #### Custom blocks
@@ -28,7 +28,7 @@ If you want to drop a custom item after breaking this block you made with Custom
 
 example:
 ````java
-NamespacedKey blockKey = new NamespacedKey(plugin, "Test");
+NamespacedKey blockKey = new NamespacedKey(plugin, "example_block");
 CustomBlock customBlock = new CustomBlock(Material.FURNACE, blockKey, Class.forName("org.super_man2006.custom_item_api.utils.blocks.EmptyCustomBlockAction"), Material.STONE);
 customBlock.setRotation(CustomBlock.Rotation.AROUND_Y);
 ``````
