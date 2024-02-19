@@ -1,7 +1,29 @@
 ### Data driven blocks and items
- - [file structure](https://github.com/Senne98/Custom-Item-Api/wiki/file-structure)
- - [items](https://github.com/Senne98/Custom-Item-Api/wiki/item-json)
- - [blocks](https://github.com/Senne98/Custom-Item-Api/wiki/block-json)
+
+#### Create a 'pack'
+To create custom items and blocks in this way, you will have to create a 'pack' similar to a datapack or a resource pack. The file structure of which looks like this:
+```
+- <namespace>
+   - blocks
+      - default_block
+      - transparent_block
+   - items
+```
+The namespace of your pack will be what shows before the item id in the give command ```namespace:item_id```.
+
+##### Add items
+To add an item you just need to create a [json](https://github.com/Senne98/Custom-Item-Api/wiki/item-json) and put it in the items folder. The name of the file will become the item id.
+
+##### Add blocks
+To add a block you need to create a [json](https://github.com/Senne98/Custom-Item-Api/wiki/block-json). If you want it to be a transparent block, you need to put it in the transparent_block folder. It is recommended to use a block that is transparent as the placed_block, otherwise it might look weird. If you want a normal block you put the json in the default_block folder. The name of the file will become the block id, for good practice you should make this id the same as the id of its item but it's not required.
+
+#### Use a 'pack'
+To use a 'pack' you need to put it in the packs folder, this can be found by going in the plugins folder and then the custom_item_api folder.
+```
+- plugins
+   - Custom_Item_Api
+	- packs
+```
 
 ### Add blocks and items from a plugin
 
