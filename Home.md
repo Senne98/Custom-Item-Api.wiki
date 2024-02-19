@@ -25,7 +25,7 @@ To use a 'pack' you need to put it in the packs folder, this can be found by goi
 	- packs
 ```
 
-### Add blocks and items from a plugin
+### Add blocks and items with a plugin
 
 #### Custom items
 You can add a custom item by creating a ```new CustomItem(Material material, NamespacedKey key, Class actions)```.
