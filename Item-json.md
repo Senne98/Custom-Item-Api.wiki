@@ -4,10 +4,10 @@
 		"material": "minecraft:item",
 		"cmd": int               //optional
 	},
-	"name": "string",       //optional
+	"name": "Mini Message",       //optional
 	"lore": [               //optional
-		"String",
-		"String",
+		"Mini Message",
+		"Mini Message",
 		...
 	],
 	"tags": {
