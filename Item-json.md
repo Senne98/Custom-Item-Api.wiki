@@ -30,7 +30,7 @@
 		"left_click": "command",
 		"right_click": "command"
 	},
-	"actions_class": "class",           //default: org.super_man2006.custom_item_api.utils.blocks.EmptyCustomItemAction
+	"actions_class": "class",           //default: org.super_man2006.custom_item_api.utils.items.EmptyCustomItemAction
 	"place_block": "plugin/minecraft:item"
 }
 ```
